@@ -51,8 +51,8 @@
 ```text
 🎮 just volleyball                  🕘 25 hrs 34 mins
 🎮 Factorio                         🕘 53 hrs 18 mins
-🎮 Batomon Showdown                 🕘 13 hrs 33 mins
-⚔️ Dota 2                           🕘 20 hrs 18 mins
+⚔️ Dota 2                           🕘 29 hrs 39 mins
+🎮 Batomon Showdown                 🕘 14 hrs 25 mins
 🎮 Sid Meier's Civilization VI      🕘 16 hrs 19 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
