@@ -51,7 +51,7 @@
 ```text
 🎮 Factorio                         🕘 53 hrs 18 mins
 🎮 just volleyball                  🕘 20 hrs 42 mins
-🎮 Batomon Showdown                 🕘 13 hrs 14 mins
+🎮 Batomon Showdown                 🕘 13 hrs 33 mins
 🎮 Sid Meier's Civilization VI      🕘 16 hrs 19 mins
 🎮 Porthole - Local Port Sharing    🕘 2 hrs 58 mins
 ```
