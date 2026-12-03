@@ -49,7 +49,7 @@
 <!-- steam-box start -->
 #### <a href="https://gist.github.com/21d4585374c70777e858bffa1f4c6bc8" target="_blank">🎮 Recently played Steam games</a>
 ```text
-🎮 just volleyball                  🕘 29 hrs 5 mins
+🎮 just volleyball                  🕘 31 hrs 45 mins
 ⚔️ Dota 2                           🕘 37 hrs 42 mins
 🎮 Batomon Showdown                 🕘 14 hrs 25 mins
 🎮 Sid Meier's Civilization VI      🕘 16 hrs 19 mins
