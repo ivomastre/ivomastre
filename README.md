@@ -51,9 +51,9 @@
 ```text
 🎮 just volleyball                  🕘 33 hrs 54 mins
 ⚔️ Dota 2                           🕘 37 hrs 42 mins
-🎮 Batomon Showdown                 🕘 14 hrs 25 mins
-🎮 Sid Meier's Civilization VI      🕘 16 hrs 19 mins
+🎮 Batomon Showdown                 🕘 15 hrs 5 mins
 🎮 Porthole - Local Port Sharing    🕘 2 hrs 58 mins
+🎮 Sid Meier's Civilization VI      🕘 16 hrs 19 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
