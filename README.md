@@ -49,11 +49,10 @@
 <!-- steam-box start -->
 #### <a href="https://gist.github.com/21d4585374c70777e858bffa1f4c6bc8" target="_blank">🎮 Recently played Steam games</a>
 ```text
-🎮 just volleyball                  🕘 36 hrs 29 mins
+🎮 just volleyball                  🕘 37 hrs 34 mins
 ⚔️ Dota 2                           🕘 37 hrs 42 mins
 🎮 Batomon Showdown                 🕘 16 hrs 38 mins
 🎮 Finals Week                      🕘 1 hrs 16 mins
-🎮 Porthole - Local Port Sharing    🕘 2 hrs 58 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
