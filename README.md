@@ -51,9 +51,8 @@
 ```text
 ⚔️ Dota 2                           🕘 37 hrs 42 mins
 🎮 just volleyball                  🕘 38 hrs 37 mins
+🎮 Path of Exile 2                  🕘 618 hrs 3 mins
 🎮 Batomon Showdown                 🕘 16 hrs 38 mins
-🎮 Path of Exile 2                  🕘 610 hrs 3 mins
-🎮 Finals Week                      🕘 1 hrs 16 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
