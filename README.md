@@ -49,9 +49,8 @@
 <!-- steam-box start -->
 #### <a href="https://gist.github.com/21d4585374c70777e858bffa1f4c6bc8" target="_blank">🎮 Recently played Steam games</a>
 ```text
-🎮 Path of Exile 2                  🕘 633 hrs 42 mins
-🎮 just volleyball                  🕘 38 hrs 37 mins
-⚔️ Dota 2                           🕘 37 hrs 42 mins
+🎮 Path of Exile 2                  🕘 640 hrs 5 mins
+🎮 just volleyball                  🕘 39 hrs 26 mins
 🎮 Batomon Showdown                 🕘 16 hrs 38 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
