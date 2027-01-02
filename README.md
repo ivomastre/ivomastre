@@ -49,7 +49,7 @@
 <!-- steam-box start -->
 #### <a href="https://gist.github.com/21d4585374c70777e858bffa1f4c6bc8" target="_blank">🎮 Recently played Steam games</a>
 ```text
-🎮 Path of Exile 2                  🕘 722 hrs 23 mins
+🎮 Path of Exile 2                  🕘 722 hrs 53 mins
 🎮 just volleyball                  🕘 47 hrs 59 mins
 🎮 The Outlast Trials               🕘 1 hrs 2 mins
 🎮 Gamble With Your Friends         🕘 0 hrs 16 mins
